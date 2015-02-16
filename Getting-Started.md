@@ -1,6 +1,6 @@
 # Introduction
 
-This guide will help you get JNIBWAPI up and running on your computer. To get a better idea of what you can do with JNIBWAPI, there is lots of information over at the [BWAPI project page](https://bwapi.github.io/) and the [old BWAPI project page](https://code.google.com/p/bwapi/) - note that the documentation relevant to JNIBWAPI 1.0 is for BWAPI 3.7.4.
+This guide will help you get JNIBWAPI up and running on your computer. Here is a [short demo video](https://www.youtube.com/watch?v=4yUy7j7skRQ) of the example 5-pool bot included in JNIBWAPI. To get a better idea of what you can do with JNIBWAPI, there is lots of information over at the [BWAPI project page](https://bwapi.github.io/) and the [old BWAPI project page](https://code.google.com/p/bwapi/) - note that the documentation relevant to JNIBWAPI 1.0 is for BWAPI 3.7.4.
 
 # Setting up JNIBWAPI
 
