@@ -6,11 +6,13 @@ JNIBWAPI allows you to build a [Starcraft](http://us.blizzard.com/en-us/games/sc
 
 Take a look at the [getting started guide](https://github.com/JNIBWAPI/JNIBWAPI/wiki/Getting-Started). If anything is unclear or does not work as expected, please edit the page or file a bug report on the issues page.
 
+If you want to make changes to the C++ side of JNIBWAPI, take a look at the [modifying JNIBWAPI](https://github.com/JNIBWAPI/JNIBWAPI/wiki/Modifying-JNIBWAPI) guide.
+
 ## Documentation
 
 JNIBWAPI (as of version 1.0) aims to closely mimic the API of BWAPI (version 3.7.4).
 
-Therefore, the best place to look for documentation is in the [BWAPI documentation](https://code.google.com/p/bwapi/wiki/OldDocumentation).
+Therefore, the best place to look for documentation is in the [BWAPI 3 documentation](https://code.google.com/p/bwapi/wiki/OldDocumentation). More general information is available at the [BWAPI website](http://bwapi.github.io/).
 
 If anything in JNIBWAPI does not work as expected according to the BWAPI documentation, please file a bug report on the issues page.
 
