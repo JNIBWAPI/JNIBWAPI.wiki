@@ -17,29 +17,11 @@ Ensure the JAVA_HOME environment variable exists and is set to a Java JDK (1.7+)
 
 Simply open `src/c/client-bridge.vcxproj` and try building the project (release, win32).
 
-If you get an error about missing `jni.h`, make sure your JAVA_HOME is set correctly then restart Visual Studio.
-
-## Visual Studio 2008
-
-Note: This method is no longer recommended
-
-In order to recompile the client module (to add the new native method that we're going to use), it is suggested that you use VS2008 Express to compile the BWAPI project that we are about to assemble. At the time of this writing, it is the only IDE with official support from the BWAPI team.
-
-To get started, we'll need to extract the contents of the BWAPI zip file (available on the BWAPI downloads page) to a folder. Remove the contents of BWAPI_3.7/ExampleAIClient/Source/, and copy client-bridge.cpp and jnibwapi_JNIBWAPI.h from jnibwapi/src/c/ to that folder. Rename client-bridge.cpp to ExampleAIClient.cpp.
-
-Open ExampleProjects.sln in VS2008 Express. You'll see the various BWAPI example projects in the solution explorer. We are interested in ExampleAIClient.
-
-First, we need to add the new header file that we generated to the project (Solution Explorer->ExampleAIClient->Header Files->Add->Existing Item->ExampleAIClient/Source/jnibwapi_JNIBWAPI.h).
-
-Secondly, we're going to need to add the JNI header files from the JDK to our include path so that our project can include them. (Solution Explorer->ExampleAIClient->Properties->C/C++->Additional Include Directories). You need to add your java/jdk1.7.0_XX/include and java/jdk1.7.0_XX/include/win32 folders to this list of directories.
-
-Finally, we want to make sure that our ExampleAIClient project exports a dynamic library (.dll), not an executable (.exe). You can set this in (Solution Explorer->Properties->Configuration Properties->General->Configuration Type).
+If you get an error about missing `jni.h`, make sure your JAVA_HOME is set correctly then restart Visual Studio and/or Windows.
 
 # Adding a new native method
 
-This example will create a simple print function to allow us access to `BWAPI::Game->printf()`
-
-To begin with, we will add the new method in Java. Open `JNIBWAPI.java` and add the following line:
+This example will create a simple print function to allow us access to `BWAPI::Game->printf()`. To begin with, we will add the new method in Java. Open `JNIBWAPI.java` and add the following line:
 
 `public native void printText(String text);`
 
