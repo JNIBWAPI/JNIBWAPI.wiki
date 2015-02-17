@@ -1,6 +1,6 @@
-# Introduction
+# Getting Started
 
-This guide will help you get JNIBWAPI up and running on your computer. Here is a [short demo video](https://www.youtube.com/watch?v=4yUy7j7skRQ) of the example 5-pool bot included in JNIBWAPI. To get a better idea of what you can do with JNIBWAPI, there is lots of information over at the [BWAPI project page](https://bwapi.github.io/) and the [old BWAPI project page](https://code.google.com/p/bwapi/) - note that the documentation relevant to JNIBWAPI 1.0 is for BWAPI 3.7.4.
+This guide will help you get JNIBWAPI up and running on your computer. Here is a [short demo video](https://www.youtube.com/watch?v=4yUy7j7skRQ) of what the example 5-pool bot included in JNIBWAPI should do. To get a better idea of what you can do with JNIBWAPI, there is lots of information over at the [BWAPI project page](https://bwapi.github.io/) and the [old BWAPI project page](https://code.google.com/p/bwapi/) - note that the documentation relevant to JNIBWAPI 1.0 is for BWAPI 3.
 
 # Setting up JNIBWAPI
 
@@ -14,7 +14,6 @@ Make sure you have the following components:
  * Chaoslauncher (included with BWAPI)
  * [JNIBWAPI 0.4+](https://drive.google.com/folderview?id=0Bxdd3L2Qj5lxamZUSUpOLVZ6c2M)
  * [Eclipse IDE](https://eclipse.org/downloads/) (any Java compiler/IDE will work but project files for Eclipse are provided to make setup easier)
- * Visual Studio 2008 (the dll requires Platform Toolset v90 - **not required** if you are not changing the C++ code)
 
 # Setup
 
@@ -23,7 +22,7 @@ Make sure you have the following components:
 1. Extract BWAPI files from zip
 1. Follow the "Build Instructions" in the README in the BWAPI files
     * Note: make sure to run vcredist_x86.exe (included in the BWAPI files)
-    * Note: the BWAPI instructions are aimed at those intending to compile bots in C++. You can skip any steps to do with compiling the BWAPI project if you are not changing any C++ code.
+    * Note: the BWAPI instructions are aimed at those intending to compile bots in C++. You can skip any steps to do with compiling the BWAPI project.
 1. Edit `<Starcraft dir>/bwapi-data/bwapi.ini`:
     * Change line 8 "`ai = bwapi-data\AI\ExampleAIModule.dll, bwapi-data\AI\TestAIModule.dll`" to "`ai = NULL`".
     * Remove line 9. 
