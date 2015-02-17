@@ -1,4 +1,4 @@
-# Introduction
+# Modifying JNIBWAPI (C++ side)
 
 If you run into a limitation of JNIBWAPI, such as a method in [Game](https://code.google.com/p/bwapi/wiki/Game) that is not implemented, you may want to improve JNIBWAPI by modifying the C++/Java interface. This tutorial outlines how to recompile the client-bridge DLL, and how to add a new function to the JNI interface.
 
@@ -27,7 +27,7 @@ This example will create a simple print function to allow us access to `BWAPI::G
 
 Recompile your JNIBWAPI project.
 
-# Generating the new C++ header
+## Generating the new C++ header
 
 Included in the JNIBWAPI distributable/repository is a simple batch file that will generate a C++ header containing the appropriate declarations. It works by reading from `JNIBWAPI.java`, so if you add a new native method to `JNIBWAPI.java`, and run the batch file, it will automatically generate the new C++ declarations for you.
 
@@ -35,7 +35,7 @@ This means that you must not edit the header file (`jnibwapi_JNIBWAPI.h`) by han
 
 To generate the new header file, simply run `src/c/GenerateJNIHeader.bat`
 
-# Implementing the new function
+## Implementing the new function
 
 Open up jnibwapi_JNIBWAPI.h and have a look at the interface declarations. We're interested in the one that we just added to the interface (printText). It should look like this:
 
